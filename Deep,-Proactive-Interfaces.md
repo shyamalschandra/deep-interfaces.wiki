@@ -1,0 +1,1 @@
+Imagine an interface that knows what you are going to do before you do it.  Imagine perfect "in the zone" AI at work where in the input and output are in full synchrony.  That's deep, proactive interfaces.
